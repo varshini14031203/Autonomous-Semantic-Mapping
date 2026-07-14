@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# ROS2 build folders
+build/
+install/
+log/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.swp
+*.bak
+
+# Python virtual environments
+venv/
+.venv/
