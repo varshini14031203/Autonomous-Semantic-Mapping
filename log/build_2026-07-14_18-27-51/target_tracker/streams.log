@@ -1,0 +1,25 @@
+[0.369s] Invoking command in '/home/varshini/target_robot_ws/src/target_tracker': PYTHONPATH=/home/varshini/target_robot_ws/build/target_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/target_tracker build --build-base /home/varshini/target_robot_ws/build/target_tracker/build install --record /home/varshini/target_robot_ws/build/target_tracker/install.log --single-version-externally-managed install_data
+[0.503s] running egg_info
+[0.503s] writing ../../build/target_tracker/target_tracker.egg-info/PKG-INFO
+[0.503s] writing dependency_links to ../../build/target_tracker/target_tracker.egg-info/dependency_links.txt
+[0.503s] writing entry points to ../../build/target_tracker/target_tracker.egg-info/entry_points.txt
+[0.503s] writing requirements to ../../build/target_tracker/target_tracker.egg-info/requires.txt
+[0.504s] writing top-level names to ../../build/target_tracker/target_tracker.egg-info/top_level.txt
+[0.504s] reading manifest file '../../build/target_tracker/target_tracker.egg-info/SOURCES.txt'
+[0.505s] writing manifest file '../../build/target_tracker/target_tracker.egg-info/SOURCES.txt'
+[0.505s] running build
+[0.505s] running build_py
+[0.505s] copying target_tracker/controller_node.py -> /home/varshini/target_robot_ws/build/target_tracker/build/lib/target_tracker
+[0.505s] running install
+[0.505s] running install_lib
+[0.506s] copying /home/varshini/target_robot_ws/build/target_tracker/build/lib/target_tracker/controller_node.py -> /home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages/target_tracker
+[0.506s] byte-compiling /home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages/target_tracker/controller_node.py to controller_node.cpython-310.pyc
+[0.506s] running install_data
+[0.506s] running install_egg_info
+[0.507s] removing '/home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages/target_tracker-0.0.0-py3.10.egg-info' (and everything under it)
+[0.507s] Copying ../../build/target_tracker/target_tracker.egg-info to /home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages/target_tracker-0.0.0-py3.10.egg-info
+[0.508s] running install_scripts
+[0.520s] Installing controller_node script to /home/varshini/target_robot_ws/install/target_tracker/lib/target_tracker
+[0.520s] Installing vision_node script to /home/varshini/target_robot_ws/install/target_tracker/lib/target_tracker
+[0.520s] writing list of installed files to '/home/varshini/target_robot_ws/build/target_tracker/install.log'
+[0.537s] Invoked command in '/home/varshini/target_robot_ws/src/target_tracker' returned '0': PYTHONPATH=/home/varshini/target_robot_ws/build/target_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/target_tracker build --build-base /home/varshini/target_robot_ws/build/target_tracker/build install --record /home/varshini/target_robot_ws/build/target_tracker/install.log --single-version-externally-managed install_data

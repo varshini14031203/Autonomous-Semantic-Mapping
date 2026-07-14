@@ -1,0 +1,19 @@
+[0.389s] Invoking command in '/home/varshini/target_robot_ws/build/target_tracker': PYTHONPATH=/home/varshini/target_robot_ws/build/target_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/varshini/target_robot_ws/build/target_tracker/build --no-deps symlink_data --force
+[0.549s] running develop
+[0.661s] running egg_info
+[0.661s] writing target_tracker.egg-info/PKG-INFO
+[0.661s] writing dependency_links to target_tracker.egg-info/dependency_links.txt
+[0.662s] writing entry points to target_tracker.egg-info/entry_points.txt
+[0.662s] writing requirements to target_tracker.egg-info/requires.txt
+[0.662s] writing top-level names to target_tracker.egg-info/top_level.txt
+[0.663s] reading manifest file 'target_tracker.egg-info/SOURCES.txt'
+[0.664s] writing manifest file 'target_tracker.egg-info/SOURCES.txt'
+[0.665s] running build_ext
+[0.665s] Creating /home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages/target-tracker.egg-link (link to .)
+[0.666s] Installing vision_node script to /home/varshini/target_robot_ws/install/target_tracker/lib/target_tracker
+[0.666s] 
+[0.666s] Installed /home/varshini/target_robot_ws/build/target_tracker
+[0.666s] running symlink_data
+[0.666s] symbolically linking /home/varshini/target_robot_ws/build/target_tracker/resource/target_tracker -> /home/varshini/target_robot_ws/install/target_tracker/share/ament_index/resource_index/packages
+[0.667s] symbolically linking /home/varshini/target_robot_ws/build/target_tracker/package.xml -> /home/varshini/target_robot_ws/install/target_tracker/share/target_tracker
+[0.693s] Invoked command in '/home/varshini/target_robot_ws/build/target_tracker' returned '0': PYTHONPATH=/home/varshini/target_robot_ws/build/target_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/varshini/target_robot_ws/install/target_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/varshini/target_robot_ws/build/target_tracker/build --no-deps symlink_data --force

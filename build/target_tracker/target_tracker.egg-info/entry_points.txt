@@ -1,0 +1,4 @@
+[console_scripts]
+controller_node = target_tracker.controller_node:main
+vision_node = target_tracker.vision_node:main
+
