@@ -222,7 +222,7 @@ The autonomous system successfully:
 
 A complete demonstration of the project can be found here:
 
-**Demo:** *(Add your LinkedIn or YouTube video link here after recording.)*
+**Demo:** https://youtu.be/vxfzt_kQgZI?si=bso2d0mOaBob-HhZ
 
 ---
 
