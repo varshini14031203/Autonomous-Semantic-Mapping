@@ -196,19 +196,7 @@ The autonomous system successfully:
 
 # 📸 Project Screenshots
 
-Add screenshots inside an `images/` folder.
 
-Example:
-
-```text
-images/
-├── gazebo.png
-├── rviz.png
-├── apriltag_detection.png
-└── semantic_map.png
-```
-
-Then include them like this:
 
 ```markdown
 ## Gazebo Simulation
@@ -221,7 +209,7 @@ Then include them like this:
 
 ## AprilTag Detection
 
-![AprilTag](images/apriltag_detection.png)
+![Vision Node](images/vision_node.png)
 
 ## Semantic Mapping
 
