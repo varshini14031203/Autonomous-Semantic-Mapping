@@ -23,7 +23,7 @@ setup(
         ],
     },
     entry_points={
-        'console_scripts': ['vision_node = target_tracker.vision_node:main','controller_node=target_tracker.controller_node:main',
+        'console_scripts': ['vision_node = target_tracker.vision_node:main'
         ],
     },
 )
