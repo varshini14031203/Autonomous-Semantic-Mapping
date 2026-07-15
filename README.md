@@ -198,7 +198,7 @@ The autonomous system successfully:
 
 
 
-```markdown
+
 ## Gazebo Simulation
 
 ![Gazebo](images/gazebo.png)
@@ -214,7 +214,7 @@ The autonomous system successfully:
 ## Semantic Mapping
 
 ![Semantic Map](images/semantic_map.png)
-```
+
 
 ---
 
